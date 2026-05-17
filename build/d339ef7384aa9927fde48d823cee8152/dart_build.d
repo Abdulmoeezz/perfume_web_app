@@ -1,0 +1,1 @@
+ /Users/veripark/Documents/Parctice_Work/web_app_perfume/build/d339ef7384aa9927fde48d823cee8152/dart_build_result.json:  /Users/veripark/Documents/Parctice_Work/web_app_perfume/.dart_tool/package_config.json /Users/veripark/Documents/Parctice_Work/web_app_perfume/pubspec.yaml /Users/veripark/Documents/SetupFlutter/flutter/bin/cache/dart-sdk/version
